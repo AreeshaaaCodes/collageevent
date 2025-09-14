@@ -1,0 +1,161 @@
+@model EventSphere.Models.Event
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<div class="container mt-4">
+    <a asp-controller="Events" asp-action="Index" class="btn btn-link">← Back to Events</a>
+    <h2 class="mb-1">@Model.Title</h2>
+    <div class="text-muted mb-3">
+        @Model.EventDate.ToLocalTime().ToString("dddd, MMM dd yyyy • HH:mm")
+    </div>
+
+    <p>@Model.Description</p>
+
+    <div class="mb-3">
+        <strong>Status:</strong> @Model.Status
+        <span class="ms-3"><strong>Capacity:</strong> @Model.Registrations.Count() / @Model.MaxAttendees</span>
+    </div>
+
+    <div class="mb-3">
+        <a class="btn btn-outline-primary btn-sm" asp-action="Ics" asp-route-id="@Model.Id">Add to Calendar (.ics)</a>
+        <a class="btn btn-outline-secondary btn-sm" target="_blank"
+           href="https://www.facebook.com/sharer/sharer.php?u=@(Url.Action("Details","Events", new { id = Model.Id }, Context.Request.Scheme))"
+           onclick="fetch('@Url.Action("ShareLog","Events")?eventId=@Model.Id&platform=Facebook')">
+            Share on Facebook
+        </a>
+        <a class="btn btn-outline-secondary btn-sm" target="_blank"
+           href="https://twitter.com/intent/tweet?text=@Uri.EscapeDataString(Model.Title)&url=@(Url.Action("Details","Events", new { id = Model.Id }, Context.Request.Scheme))"
+           onclick="fetch('@Url.Action("ShareLog","Events")?eventId=@Model.Id&platform=X')">
+            Share on X
+        </a>
+        <a class="btn btn-outline-secondary btn-sm" target="_blank"
+           href="https://www.linkedin.com/sharing/share-offsite/?url=@(Url.Action("Details","Events", new { id = Model.Id }, Context.Request.Scheme))"
+           onclick="fetch('@Url.Action("ShareLog","Events")?eventId=@Model.Id&platform=LinkedIn')">
+            Share on LinkedIn
+        </a>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+    @if (TempData["Info"] != null)
+    {
+        <div class="alert alert-info">@TempData["Info"]</div>
+    }
+
+    <div class="mb-4">
+        <form asp-controller="Events" asp-action="Register" asp-route-id="@Model.Id" method="post" class="d-inline">
+            <button type="submit" class="btn btn-primary">Register</button>
+        </form>
+        <form asp-controller="Events" asp-action="Cancel" asp-route-id="@Model.Id" method="post" class="d-inline ms-2">
+            <button type="submit" class="btn btn-outline-secondary">Cancel Registration</button>
+        </form>
+        <a class="btn btn-outline-dark ms-2" asp-action="ExportCsv" asp-route-id="@Model.Id">Export CSV</a>
+    </div>
+
+    <div class="mb-4">
+        <h5>Attendance & Certificates (Organizer/Admin)</h5>
+        <form asp-action="MarkAttendance" method="post" class="row g-2 align-items-end">
+            <input type="hidden" name="id" value="@Model.Id" />
+            <div class="col-sm-3">
+                <label class="form-label">User Id</label>
+                <input name="userId" type="number" class="form-control" />
+            </div>
+            <div class="col-sm-3">
+                <label class="form-label">Attended?</label>
+                <select name="attended" class="form-select">
+                    <option value="true">Yes</option>
+                    <option value="false">No</option>
+                </select>
+            </div>
+            <div class="col-sm-3 d-grid">
+                <button class="btn btn-outline-success" type="submit">Save Attendance</button>
+            </div>
+        </form>
+
+        <div class="mt-2">
+            <a class="btn btn-sm btn-outline-dark" asp-action="CheckIn" asp-route-eventId="@Model.Id" asp-route-userId="1">
+                Quick Check-In (user 1)
+            </a>
+        </div>
+
+        <form asp-action="IssueCertificate" method="post" class="row g-2 align-items-end mt-2">
+            <input type="hidden" name="id" value="@Model.Id" />
+            <div class="col-sm-3">
+                <label class="form-label">User Id</label>
+                <input name="userId" type="number" class="form-control" />
+            </div>
+            <div class="col-sm-3">
+                <label class="form-label">Fee Amount</label>
+                <input name="feeAmount" type="number" step="0.01" class="form-control" />
+            </div>
+            <div class="col-sm-3 d-grid">
+                <button class="btn btn-outline-primary" type="submit">Issue Certificate</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="mb-4">
+        <strong>Organizer:</strong>
+        @Model.Organizer?.FirstName @Model.Organizer?.LastName (@Model.Organizer?.Email)
+    </div>
+
+    <div class="mb-4">
+        <a class="btn btn-outline-warning" asp-action="Edit" asp-route-id="@Model.Id">Edit Event</a>
+    </div>
+
+    <h5>Feedback</h5>
+    @if (Model.Feedback.Any())
+    {
+        <ul class="list-group mb-3">
+            @foreach (var f in Model.Feedback.OrderByDescending(f => f.SubmittedOn))
+            {
+                <li class="list-group-item">
+                    <div class="d-flex justify-content-between">
+                        <span>⭐ @f.Rating</span>
+                        <small class="text-muted">@f.SubmittedOn.ToLocalTime().ToString("g")</small>
+                    </div>
+                    @if (!string.IsNullOrWhiteSpace(f.Comments))
+                    {
+                        <div class="mt-1">@f.Comments</div>
+                    }
+                </li>
+            }
+        </ul>
+    }
+    else
+    {
+        <div class="alert alert-secondary">No feedback yet.</div>
+    }
+
+    <div class="card">
+        <div class="card-body">
+            <h6 class="card-title">Leave your feedback</h6>
+            <form asp-controller="Events" asp-action="Feedback" method="post">
+                <input type="hidden" name="id" value="@Model.Id" />
+                <div class="row g-2 align-items-center">
+                    <div class="col-sm-2">
+                        <label class="form-label">Rating</label>
+                        <select name="rating" class="form-select">
+                            <option value="5">5</option>
+                            <option value="4">4</option>
+                            <option value="3">3</option>
+                            <option value="2">2</option>
+                            <option value="1">1</option>
+                        </select>
+                    </div>
+                    <div class="col-sm-8">
+                        <label class="form-label">Comments (optional)</label>
+                        <input type="text" name="comments" class="form-control" placeholder="Your thoughts..." />
+                    </div>
+                    <div class="col-sm-2 d-grid">
+                        <label class="form-label"> </label>
+                        <button type="submit" class="btn btn-success">Submit</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

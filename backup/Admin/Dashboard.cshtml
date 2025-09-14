@@ -1,0 +1,28 @@
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container mt-4">
+    <h2>Admin Dashboard</h2>
+    <div class="row g-3 mt-2">
+        <div class="col-md-3">
+            <div class="card text-center"><div class="card-body"><div class="h4">@ViewBag.TotalUsers</div><div class="text-muted">Users</div></div></div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-center"><div class="card-body"><div class="h4">@ViewBag.TotalEvents</div><div class="text-muted">Events</div></div></div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-center"><div class="card-body"><div class="h4">@ViewBag.PendingEvents</div><div class="text-muted">Pending</div></div></div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-center"><div class="card-body"><div class="h4">@ViewBag.TotalRegistrations</div><div class="text-muted">Registrations</div></div></div>
+        </div>
+    </div>
+    <div class="row g-3 mt-2">
+        <div class="col-md-3">
+            <div class="card text-center"><div class="card-body"><div class="h4">@ViewBag.TotalFeedback</div><div class="text-muted">Feedback</div></div></div>
+        </div>
+    </div>
+</div>
+
+

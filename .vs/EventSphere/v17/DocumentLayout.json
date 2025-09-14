@@ -1,0 +1,426 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\backup\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:backup\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\backup\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:backup\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\backup\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:backup\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\models\\eventregistrations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:models\\eventregistrations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\models\\eventregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:models\\eventregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\backup\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:backup\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\models\\announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:models\\announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\views\\events\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:views\\events\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xoxom\\OneDrive\\Desktop\\asp.net\\InfoMinds_EventSphere\\College_Event_management\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\views\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:views\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\models\\gallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:models\\gallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\models\\data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:models\\data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\backup\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:backup\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\models\\savedmedia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:models\\savedmedia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\models\\participants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:models\\participants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|c:\\users\\xoxom\\onedrive\\desktop\\eventsphere\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FD0C73-AB52-4755-9D26-85358FFEDA9C}|EventSphere.csproj|solutionrelative:models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\backup\\Events\\Index.cshtml",
+              "RelativeDocumentMoniker": "backup\\Events\\Index.cshtml",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\backup\\Events\\Index.cshtml",
+              "RelativeToolTip": "backup\\Events\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T20:09:27.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\backup\\EventsController.cs",
+              "RelativeDocumentMoniker": "backup\\EventsController.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\backup\\EventsController.cs",
+              "RelativeToolTip": "backup\\EventsController.cs",
+              "ViewState": "AgIAAJUAAACAZ2ZmZiYuwNMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T19:58:59.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "Controllers\\EventsController.cs",
+              "ViewState": "AgIAABIAAAAAPDMzMzPjvysAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T17:27:32.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Views\\Events\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Events\\Index.cshtml",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Views\\Events\\Index.cshtml",
+              "RelativeToolTip": "Views\\Events\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAADwv0sAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T14:40:23.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Views\\Events\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Events\\Details.cshtml",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Views\\Events\\Details.cshtml",
+              "RelativeToolTip": "Views\\Events\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-12T14:37:26.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\backup\\AdminController.cs",
+              "RelativeDocumentMoniker": "backup\\AdminController.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\backup\\AdminController.cs",
+              "RelativeToolTip": "backup\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T12:28:11.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\backup\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "backup\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\backup\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "backup\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T12:27:41.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Participants.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\Participants.cs",
+              "RelativeDocumentMoniker": "Models\\Participants.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\Participants.cs",
+              "RelativeToolTip": "Models\\Participants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:31:50.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\Data\\DbContext.cs",
+              "RelativeDocumentMoniker": "Models\\Data\\DbContext.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\Data\\DbContext.cs",
+              "RelativeToolTip": "Models\\Data\\DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:41:38.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEgAAACAZmZmZmYkwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:55:54.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Announcement.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\Announcement.cs",
+              "RelativeDocumentMoniker": "Models\\Announcement.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\Announcement.cs",
+              "RelativeToolTip": "Models\\Announcement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:40:14.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "Models\\Event.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\Event.cs",
+              "RelativeToolTip": "Models\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:29:05.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T10:19:34.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EventRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\EventRegistration.cs",
+              "RelativeDocumentMoniker": "Models\\EventRegistration.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\EventRegistration.cs",
+              "RelativeToolTip": "Models\\EventRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:29:47.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EventRegistrations.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\EventRegistrations.cs",
+              "RelativeDocumentMoniker": "Models\\EventRegistrations.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\EventRegistrations.cs",
+              "RelativeToolTip": "Models\\EventRegistrations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:38:25.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FeedBack.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\FeedBack.cs",
+              "RelativeDocumentMoniker": "Models\\FeedBack.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\FeedBack.cs",
+              "RelativeToolTip": "Models\\FeedBack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:34:40.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Gallery.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\Gallery.cs",
+              "RelativeDocumentMoniker": "Models\\Gallery.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\Gallery.cs",
+              "RelativeToolTip": "Models\\Gallery.cs",
+              "ViewState": "AgIAAAAAAAB/ZmZmZmYkwAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:33:44.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "Models\\Notification.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\Notification.cs",
+              "RelativeToolTip": "Models\\Notification.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:32:46.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SavedMedia.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\SavedMedia.cs",
+              "RelativeDocumentMoniker": "Models\\SavedMedia.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\SavedMedia.cs",
+              "RelativeToolTip": "Models\\SavedMedia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:31:26.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAABgAAABA/////38SwCMAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:28:09.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\backup\\HomeController.cs",
+              "RelativeDocumentMoniker": "backup\\HomeController.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\backup\\HomeController.cs",
+              "RelativeToolTip": "backup\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T11:52:36.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\EventSphere\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-11T08:53:42.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\xoxom\\OneDrive\\Desktop\\asp.net\\InfoMinds_EventSphere\\College_Event_management\\Program.cs",
+              "RelativeDocumentMoniker": "..\\asp.net\\InfoMinds_EventSphere\\College_Event_management\\Program.cs",
+              "ToolTip": "C:\\Users\\xoxom\\OneDrive\\Desktop\\asp.net\\InfoMinds_EventSphere\\College_Event_management\\Program.cs",
+              "RelativeToolTip": "..\\asp.net\\InfoMinds_EventSphere\\College_Event_management\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:25:45.543Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

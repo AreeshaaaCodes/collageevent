@@ -1,0 +1,75 @@
+@model IEnumerable<EventSphere.Models.Event>
+@{
+    ViewData["Title"] = "Events";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-3">Events</h2>
+
+    <!-- Combined Search + Filters Form -->
+    <form method="get" class="row g-2 mb-3">
+        <div class="col-sm-6">
+            <input type="text" name="q" value="@Context.Request.Query["q"]" class="form-control" placeholder="Search events..." />
+        </div>
+        <div class="col-sm-3">
+            <select name="category" class="form-select">
+                <option value="">All Categories</option>
+                <option value="Technical" selected="@(Context.Request.Query["category"]=="Technical")">Technical</option>
+                <option value="Cultural" selected="@(Context.Request.Query["category"]=="Cultural")">Cultural</option>
+                <option value="Sports" selected="@(Context.Request.Query["category"]=="Sports")">Sports</option>
+                <option value="Workshop" selected="@(Context.Request.Query["category"]=="Workshop")">Workshop</option>
+            </select>
+        </div>
+        <div class="col-sm-3 d-flex">
+            <input type="date" name="from" value="@Context.Request.Query["from"]" class="form-control me-2" />
+            <input type="date" name="to" value="@Context.Request.Query["to"]" class="form-control me-2" />
+            <button class="btn btn-primary" type="submit">Filter</button>
+        </div>
+    </form>
+
+    <!-- Department Filter -->
+    <form method="get" class="row g-2 mb-3">
+        <div class="col-sm-6">
+            <input type="text" name="department" value="@Context.Request.Query["department"]" class="form-control" placeholder="Organizer Department" />
+        </div>
+        <div class="col-sm-3">
+            <button class="btn btn-outline-secondary" type="submit">Filter by Department</button>
+        </div>
+    </form>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">No events found.</div>
+    }
+    else
+    {
+        <div class="list-group">
+            @foreach (var e in Model)
+            {
+                var confirmed = e.Registrations?.Count(r => r.Status == "confirmed") ?? 0;
+                var slots = (e.MaxAttendees ?? 0) - confirmed;
+
+                <a class="list-group-item list-group-item-action" asp-controller="Events" asp-action="Details" asp-route-id="@e.Id">
+                    <div class="d-flex w-100 justify-content-between">
+                        <h5 class="mb-1">@e.Title</h5>
+                        <small>@e.EventDate.ToLocalTime().ToString("MMM dd, yyyy HH:mm")</small>
+                    </div>
+                    <p class="mb-1">@e.Description</p>
+                    <small>
+                        Organizer: @e.Organizer?.FirstName @e.Organizer?.LastName
+                        • Max: @e.MaxAttendees
+                        • Slots left: @slots
+                        @if (!string.IsNullOrEmpty(e.Category))
+                        {
+                            <text> • @e.Category</text>
+                        }
+                        @if (!string.IsNullOrEmpty(e.Venue))
+                        {
+                            <text> • @e.Venue</text>
+                        }
+                    </small>
+                </a>
+            }
+        </div>
+    }
+</div>

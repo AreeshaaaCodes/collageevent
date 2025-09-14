@@ -1,0 +1,40 @@
+@model IEnumerable<EventSphere.Models.Event>
+@{
+    ViewData["Title"] = "Pending Events";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-3">Pending Events</h2>
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+    @if (!Model.Any())
+    {
+        <div class="alert alert-secondary">No pending events.</div>
+    }
+    else
+    {
+        <div class="list-group">
+            @foreach (var e in Model)
+            {
+                <div class="list-group-item">
+                    <div class="d-flex w-100 justify-content-between">
+                        <h5 class="mb-1">@e.Title</h5>
+                        <small>@e.EventDate.ToLocalTime().ToString("MMM dd, yyyy HH:mm")</small>
+                    </div>
+                    <div class="mb-2">@e.Description</div>
+                    <div class="small text-muted mb-2">Organizer: @e.Organizer?.FirstName @e.Organizer?.LastName</div>
+                    <form asp-action="Approve" asp-route-id="@e.Id" method="post" class="d-inline">
+                        <button class="btn btn-success btn-sm" type="submit">Approve</button>
+                    </form>
+                    <form asp-action="Reject" asp-route-id="@e.Id" method="post" class="d-inline ms-2">
+                        <button class="btn btn-outline-danger btn-sm" type="submit">Reject</button>
+                    </form>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+

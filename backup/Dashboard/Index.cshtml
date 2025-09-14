@@ -1,0 +1,75 @@
+@{
+    ViewData["Title"] = "My Dashboard";
+    var regs = (IEnumerable<EventSphere.Models.EventRegistration>)ViewBag.Registrations;
+    var saved = (IEnumerable<EventSphere.Models.SavedMedia>)ViewBag.Saved;
+    var notes = (IEnumerable<EventSphere.Models.Notification>)ViewBag.Notifications;
+}
+
+<div class="container mt-4">
+    <h2>My Dashboard</h2>
+    <div class="row g-4 mt-1">
+        <div class="col-md-6">
+            <h5>My Registrations</h5>
+            @if (!regs.Any())
+            {
+                <div class="alert alert-secondary">No registrations yet.</div>
+            }
+            else
+            {
+                <ul class="list-group">
+                    @foreach (var r in regs)
+                    {
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>
+                                <a asp-controller="Events" asp-action="Details" asp-route-id="@r.EventId">@r.Event?.Title</a>
+                                <span class="text-muted small ms-2">@r.Status</span>
+                            </span>
+                            <small>@r.RegisteredOn.ToLocalTime().ToString("g")</small>
+                        </li>
+                    }
+                </ul>
+            }
+        </div>
+        <div class="col-md-6">
+            <h5>Saved Media</h5>
+            @if (!saved.Any())
+            {
+                <div class="alert alert-secondary">No saved items.</div>
+            }
+            else
+            {
+                <ul class="list-group">
+                    @foreach (var s in saved)
+                    {
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>@s.Gallery?.Caption</span>
+                            <small>@s.SavedOn.ToLocalTime().ToString("g")</small>
+                        </li>
+                    }
+                </ul>
+            }
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <h5>Notifications</h5>
+        @if (!notes.Any())
+        {
+            <div class="alert alert-secondary">No notifications.</div>
+        }
+        else
+        {
+            <ul class="list-group">
+                @foreach (var n in notes)
+                {
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>@n.Message</span>
+                        <small>@n.CreatedOn.ToLocalTime().ToString("g")</small>
+                    </li>
+                }
+            </ul>
+        }
+    </div>
+</div>
+
+

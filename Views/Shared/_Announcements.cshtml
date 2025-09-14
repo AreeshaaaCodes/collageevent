@@ -1,0 +1,29 @@
+@using EventSphere.Models.Data
+@inject ApplicationDbContext Db
+
+@{
+    var items = Db.Announcements
+        .OrderByDescending(a => a.Id)
+        .Take(5)
+        .ToList();
+}
+
+@if (!items.Any())
+{
+    <div class="alert alert-info">No announcements right now.</div>
+}
+else
+{
+    <div class="list-group">
+        @foreach (var a in items)
+        {
+            <div class="list-group-item">
+                <div class="fw-semibold">@a.Title</div>
+                <div class="small text-muted">@DateTime.UtcNow.ToString("g")</div>
+                <div>@a.Content</div>
+            </div>
+        }
+    </div>
+}
+
+

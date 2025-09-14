@@ -1,0 +1,47 @@
+@model IEnumerable<EventSphere.Models.Gallery>
+@{
+    ViewData["Title"] = "Event Media";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-3">Event Media</h2>
+    @if (!Model.Any())
+    {
+        <div class="alert alert-secondary">No media for this event.</div>
+    }
+    else
+    {
+        <div class="row g-3">
+            @foreach (var m in Model)
+            {
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100">
+                        @if (m.FileType == "image")
+                        {
+                            <img class="card-img-top" src="@m.FileUrl" alt="@m.Caption" />
+                        }
+                        else
+                        {
+                            <div class="ratio ratio-16x9">
+                                <iframe src="@m.FileUrl" title="video" allowfullscreen></iframe>
+                            </div>
+                        }
+                        <div class="card-body">
+                            <div class="card-text">@m.Caption</div>
+                            <div class="mt-2">
+                                <form asp-controller="Gallery" asp-action="Save" asp-route-id="@m.Id" method="post" class="d-inline">
+                                    <button class="btn btn-sm btn-outline-primary" type="submit">Save</button>
+                                </form>
+                                <form asp-controller="Gallery" asp-action="Unsave" asp-route-id="@m.Id" method="post" class="d-inline ms-1">
+                                    <button class="btn btn-sm btn-outline-secondary" type="submit">Unsave</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+

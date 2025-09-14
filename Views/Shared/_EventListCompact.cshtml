@@ -1,0 +1,40 @@
+@using EventSphere.Models.Data
+@inject ApplicationDbContext Db
+
+@{
+    List<EventSphere.Models.Event> items = new();
+    try
+    {
+        items = Db.Events
+            .Where(e => e.Status == "Approved")
+            .OrderBy(e => e.EventDate)
+            .Take(5)
+            .ToList();
+    }
+    catch
+    {
+        items = new List<EventSphere.Models.Event>();
+    }
+}
+
+@if (!items.Any())
+{
+    <div class="alert alert-secondary">No approved events to display.</div>
+}
+else
+{
+    <ul class="list-group">
+        @foreach (var e in items)
+        {
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                    <a asp-controller="Events" asp-action="Details" asp-route-id="@e.Id">@e.Title</a>
+                    <div class="text-muted small">@e.EventDate.ToLocalTime().ToString("MMM dd, yyyy HH:mm")</div>
+                </div>
+                <span class="badge bg-primary rounded-pill">@e.MaxAttendees</span>
+            </li>
+        }
+    </ul>
+}
+
+
